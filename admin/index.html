@@ -336,6 +336,8 @@ const FEATURES = [
   { key: "sekka", label: "Sekka assistant", group: "More", icon: "spark", note: "Sekka opened." },
   { key: "report_incident", label: "Reports", group: "More", icon: "alert", note: "An incident or a speed camera reported." },
   { key: "share_link", label: "Share links", group: "More", icon: "share", note: "A location or trip link shared." },
+  { key: "shared_place", label: "Places received", group: "More", icon: "share", note: "A place shared to Masar from Google Maps, WhatsApp or another app." },
+  { key: "shared_place_missed", label: "Received, no exact point", group: "More", icon: "alert", note: "A shared place whose exact point could not be read. A jump here means Google changed something." },
   { key: "settings", label: "Settings", group: "More", icon: "gear", note: "The Settings screen opened." },
 ];
 const FEATURE = Object.fromEntries(FEATURES.map((f) => [f.key, f]));
