@@ -1,0 +1,11 @@
+/* The legal pages (tools/links_site/legal_pages.py): long text, both languages on one page. */
+.legal { max-width: 680px; margin: 0 auto; padding: 20px 20px calc(48px + env(safe-area-inset-bottom)); font-size: 16px; line-height: 1.65; }
+.legal h1 { font-size: 26px; line-height: 1.3; margin: 24px 0 8px; }
+.legal h2 { font-size: 18px; line-height: 1.4; margin: 28px 0 6px; }
+.legal p, .legal ul { margin: 0 0 12px; }
+.legal ul { padding-inline-start: 22px; }
+.legal li { margin-bottom: 8px; }
+.legal article + article { margin-top: 56px; border-top: 1px solid currentColor; }
+.legal .langs { display: flex; gap: 8px; }
+.legal .langs a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border: 1px solid currentColor; border-radius: 22px; text-decoration: none; }
+.legal a { color: inherit; overflow-wrap: anywhere; }
